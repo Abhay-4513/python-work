@@ -6,4 +6,4 @@ class Employee:
         print(f"The language is : {self.language} and the salary is : {self.salary}")
 
 abhay = Employee()
-abhay.getInfo()
+abhay.getInfo()    # Employee.getInfo(harry) , we can also write in this way also 
