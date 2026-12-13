@@ -7,15 +7,16 @@ class Employee:
 
     @property
     def name(self):
-      return self.jname
+      return f"{self.jname} {self.aname}"
 
     @name.setter
     def name(self,value):
-      self.jname = value
+      self.jname = value.split(" ")[0]
+      self.aname = value.split(" ")[1]
 
 j = Employee()
 j.a = 328
-j.name = "toki"
-print(j.name)
+j.name = "tony stark"
+print(j.jname,j.aname)
 
 j.show()
